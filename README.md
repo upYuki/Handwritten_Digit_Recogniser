@@ -16,7 +16,7 @@ A simple machine learning project that recognizes handwritten digits (0–9) usi
 
    ```bash
    git clone YOUR_REPOSITORY_URL
-   cd handwritten-digit-recognizer
+   cd Handwritten_Digit_Recognizer
    ```
 
 2. Create and activate a virtual environment:
